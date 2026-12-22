@@ -1,0 +1,405 @@
+DEBUG - 2026-11-16 08:15:33 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-11-16 08:15:39 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-11-16 08:19:01 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-11-16 08:19:01 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-11-16 09:10:40 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-11-16 09:10:43 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2026-11-16 09:10:43 --> Unknown column 'kategori.id' in 'on clause'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 300.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(300): mysqli->query('SELECT COUNT(*) AS `numrows`
+FROM `produk`
+LEFT JOIN `kategori` ON `kategori`.`id` = `produk`.`kategori_id`', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(908): CodeIgniter\Database\MySQLi\Connection->execute('SELECT COUNT(*) AS `numrows`
+FROM `produk`
+LEFT JOIN `kategori` ON `kategori`.`id` = `produk`.`kategori_id`')
+ 3 SYSTEMPATH\Database\BaseConnection.php(825): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT COUNT(*) AS `numrows`
+FROM `produk`
+LEFT JOIN `kategori` ON `kategori`.`id` = `produk`.`kategori_id`')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1743): CodeIgniter\Database\BaseConnection->query('SELECT COUNT(*) AS `numrows`
+FROM `produk`
+LEFT JOIN `kategori` ON `kategori`.`id` = `produk`.`kategori_id`', [], false)
+ 5 SYSTEMPATH\Model.php(525): CodeIgniter\Database\BaseBuilder->countAllResults(false)
+ 6 SYSTEMPATH\BaseModel.php(1333): CodeIgniter\Model->countAllResults(false)
+ 7 APPPATH\Models\ProdukModel.php(42): CodeIgniter\BaseModel->paginate(10, 'produk')
+ 8 APPPATH\Controllers\Produk.php(24): App\Models\ProdukModel->getProdukPaginated(10, '')
+ 9 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\Produk->index()
+10 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Produk))
+11 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+13 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+14 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+15 SYSTEMPATH\rewrite.php(44): require_once('D:\\pos\\public\\index.php')
+CRITICAL - 2026-11-16 09:10:43 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'kategori.id' in 'on clause'
+[Method: GET, Route: produk]
+in SYSTEMPATH\Database\BaseConnection.php on line 863.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1743): CodeIgniter\Database\BaseConnection->query('SELECT COUNT(*) AS `numrows`
+FROM `produk`
+LEFT JOIN `kategori` ON `kategori`.`id` = `produk`.`kategori_id`', [], false)
+ 2 SYSTEMPATH\Model.php(525): CodeIgniter\Database\BaseBuilder->countAllResults(false)
+ 3 SYSTEMPATH\BaseModel.php(1333): CodeIgniter\Model->countAllResults(false)
+ 4 APPPATH\Models\ProdukModel.php(42): CodeIgniter\BaseModel->paginate(10, 'produk')
+ 5 APPPATH\Controllers\Produk.php(24): App\Models\ProdukModel->getProdukPaginated(10, '')
+ 6 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\Produk->index()
+ 7 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Produk))
+ 8 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('D:\\pos\\public\\index.php')
+CRITICAL - 2026-11-16 09:10:43 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'kategori.id' in 'on clause'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 310.
+ 1 SYSTEMPATH\Database\BaseConnection.php(908): CodeIgniter\Database\MySQLi\Connection->execute('SELECT COUNT(*) AS `numrows`
+FROM `produk`
+LEFT JOIN `kategori` ON `kategori`.`id` = `produk`.`kategori_id`')
+ 2 SYSTEMPATH\Database\BaseConnection.php(825): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT COUNT(*) AS `numrows`
+FROM `produk`
+LEFT JOIN `kategori` ON `kategori`.`id` = `produk`.`kategori_id`')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1743): CodeIgniter\Database\BaseConnection->query('SELECT COUNT(*) AS `numrows`
+FROM `produk`
+LEFT JOIN `kategori` ON `kategori`.`id` = `produk`.`kategori_id`', [], false)
+ 4 SYSTEMPATH\Model.php(525): CodeIgniter\Database\BaseBuilder->countAllResults(false)
+ 5 SYSTEMPATH\BaseModel.php(1333): CodeIgniter\Model->countAllResults(false)
+ 6 APPPATH\Models\ProdukModel.php(42): CodeIgniter\BaseModel->paginate(10, 'produk')
+ 7 APPPATH\Controllers\Produk.php(24): App\Models\ProdukModel->getProdukPaginated(10, '')
+ 8 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\Produk->index()
+ 9 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Produk))
+10 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+14 SYSTEMPATH\rewrite.php(44): require_once('D:\\pos\\public\\index.php')
+CRITICAL - 2026-11-16 09:10:43 --> [Caused by] mysqli_sql_exception: Unknown column 'kategori.id' in 'on clause'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 300.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(300): mysqli->query('SELECT COUNT(*) AS `numrows`
+FROM `produk`
+LEFT JOIN `kategori` ON `kategori`.`id` = `produk`.`kategori_id`', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(908): CodeIgniter\Database\MySQLi\Connection->execute('SELECT COUNT(*) AS `numrows`
+FROM `produk`
+LEFT JOIN `kategori` ON `kategori`.`id` = `produk`.`kategori_id`')
+ 3 SYSTEMPATH\Database\BaseConnection.php(825): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT COUNT(*) AS `numrows`
+FROM `produk`
+LEFT JOIN `kategori` ON `kategori`.`id` = `produk`.`kategori_id`')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1743): CodeIgniter\Database\BaseConnection->query('SELECT COUNT(*) AS `numrows`
+FROM `produk`
+LEFT JOIN `kategori` ON `kategori`.`id` = `produk`.`kategori_id`', [], false)
+ 5 SYSTEMPATH\Model.php(525): CodeIgniter\Database\BaseBuilder->countAllResults(false)
+ 6 SYSTEMPATH\BaseModel.php(1333): CodeIgniter\Model->countAllResults(false)
+ 7 APPPATH\Models\ProdukModel.php(42): CodeIgniter\BaseModel->paginate(10, 'produk')
+ 8 APPPATH\Controllers\Produk.php(24): App\Models\ProdukModel->getProdukPaginated(10, '')
+ 9 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\Produk->index()
+10 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Produk))
+11 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+13 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+14 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+15 SYSTEMPATH\rewrite.php(44): require_once('D:\\pos\\public\\index.php')
+DEBUG - 2026-11-16 09:16:37 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2026-11-16 09:16:37 --> Unknown column 'kategori.namakategori' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 300.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(300): mysqli->query('SELECT `produk`.*, `kategori`.`namakategori`
+FROM `produk`
+LEFT JOIN `kategori` ON `kategori`.`id_kategori` = 
+                    `produk`.`id_kategori`
+ORDER BY `produk`.`id_produk` DESC
+ LIMIT 10', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(908): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `produk`.*, `kategori`.`namakategori`
+FROM `produk`
+LEFT JOIN `kategori` ON `kategori`.`id_kategori` = 
+                    `produk`.`id_kategori`
+ORDER BY `produk`.`id_produk` DESC
+ LIMIT 10')
+ 3 SYSTEMPATH\Database\BaseConnection.php(825): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `produk`.*, `kategori`.`namakategori`
+FROM `produk`
+LEFT JOIN `kategori` ON `kategori`.`id_kategori` = 
+                    `produk`.`id_kategori`
+ORDER BY `produk`.`id_produk` DESC
+ LIMIT 10')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1659): CodeIgniter\Database\BaseConnection->query('SELECT `produk`.*, `kategori`.`namakategori`
+FROM `produk`
+LEFT JOIN `kategori` ON `kategori`.`id_kategori` = 
+                    `produk`.`id_kategori`
+ORDER BY `produk`.`id_produk` DESC
+ LIMIT 10', [], false)
+ 5 SYSTEMPATH\Model.php(255): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\BaseModel.php(676): CodeIgniter\Model->doFindAll(10, 0)
+ 7 SYSTEMPATH\BaseModel.php(1337): CodeIgniter\BaseModel->findAll(10, 0)
+ 8 APPPATH\Models\ProdukModel.php(43): CodeIgniter\BaseModel->paginate(10, 'produk')
+ 9 APPPATH\Controllers\Produk.php(24): App\Models\ProdukModel->getProdukPaginated(10, '')
+10 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\Produk->index()
+11 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Produk))
+12 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+13 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+14 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+15 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+16 SYSTEMPATH\rewrite.php(44): require_once('D:\\pos\\public\\index.php')
+CRITICAL - 2026-11-16 09:16:37 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'kategori.namakategori' in 'field list'
+[Method: GET, Route: produk]
+in SYSTEMPATH\Database\BaseConnection.php on line 863.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1659): CodeIgniter\Database\BaseConnection->query('SELECT `produk`.*, `kategori`.`namakategori`
+FROM `produk`
+LEFT JOIN `kategori` ON `kategori`.`id_kategori` = 
+                    `produk`.`id_kategori`
+ORDER BY `produk`.`id_produk` DESC
+ LIMIT 10', [], false)
+ 2 SYSTEMPATH\Model.php(255): CodeIgniter\Database\BaseBuilder->get()
+ 3 SYSTEMPATH\BaseModel.php(676): CodeIgniter\Model->doFindAll(10, 0)
+ 4 SYSTEMPATH\BaseModel.php(1337): CodeIgniter\BaseModel->findAll(10, 0)
+ 5 APPPATH\Models\ProdukModel.php(43): CodeIgniter\BaseModel->paginate(10, 'produk')
+ 6 APPPATH\Controllers\Produk.php(24): App\Models\ProdukModel->getProdukPaginated(10, '')
+ 7 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\Produk->index()
+ 8 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Produk))
+ 9 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+13 SYSTEMPATH\rewrite.php(44): require_once('D:\\pos\\public\\index.php')
+CRITICAL - 2026-11-16 09:16:37 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'kategori.namakategori' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 310.
+ 1 SYSTEMPATH\Database\BaseConnection.php(908): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `produk`.*, `kategori`.`namakategori`
+FROM `produk`
+LEFT JOIN `kategori` ON `kategori`.`id_kategori` = 
+                    `produk`.`id_kategori`
+ORDER BY `produk`.`id_produk` DESC
+ LIMIT 10')
+ 2 SYSTEMPATH\Database\BaseConnection.php(825): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `produk`.*, `kategori`.`namakategori`
+FROM `produk`
+LEFT JOIN `kategori` ON `kategori`.`id_kategori` = 
+                    `produk`.`id_kategori`
+ORDER BY `produk`.`id_produk` DESC
+ LIMIT 10')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1659): CodeIgniter\Database\BaseConnection->query('SELECT `produk`.*, `kategori`.`namakategori`
+FROM `produk`
+LEFT JOIN `kategori` ON `kategori`.`id_kategori` = 
+                    `produk`.`id_kategori`
+ORDER BY `produk`.`id_produk` DESC
+ LIMIT 10', [], false)
+ 4 SYSTEMPATH\Model.php(255): CodeIgniter\Database\BaseBuilder->get()
+ 5 SYSTEMPATH\BaseModel.php(676): CodeIgniter\Model->doFindAll(10, 0)
+ 6 SYSTEMPATH\BaseModel.php(1337): CodeIgniter\BaseModel->findAll(10, 0)
+ 7 APPPATH\Models\ProdukModel.php(43): CodeIgniter\BaseModel->paginate(10, 'produk')
+ 8 APPPATH\Controllers\Produk.php(24): App\Models\ProdukModel->getProdukPaginated(10, '')
+ 9 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\Produk->index()
+10 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Produk))
+11 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+13 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+14 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+15 SYSTEMPATH\rewrite.php(44): require_once('D:\\pos\\public\\index.php')
+CRITICAL - 2026-11-16 09:16:37 --> [Caused by] mysqli_sql_exception: Unknown column 'kategori.namakategori' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 300.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(300): mysqli->query('SELECT `produk`.*, `kategori`.`namakategori`
+FROM `produk`
+LEFT JOIN `kategori` ON `kategori`.`id_kategori` = 
+                    `produk`.`id_kategori`
+ORDER BY `produk`.`id_produk` DESC
+ LIMIT 10', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(908): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `produk`.*, `kategori`.`namakategori`
+FROM `produk`
+LEFT JOIN `kategori` ON `kategori`.`id_kategori` = 
+                    `produk`.`id_kategori`
+ORDER BY `produk`.`id_produk` DESC
+ LIMIT 10')
+ 3 SYSTEMPATH\Database\BaseConnection.php(825): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `produk`.*, `kategori`.`namakategori`
+FROM `produk`
+LEFT JOIN `kategori` ON `kategori`.`id_kategori` = 
+                    `produk`.`id_kategori`
+ORDER BY `produk`.`id_produk` DESC
+ LIMIT 10')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1659): CodeIgniter\Database\BaseConnection->query('SELECT `produk`.*, `kategori`.`namakategori`
+FROM `produk`
+LEFT JOIN `kategori` ON `kategori`.`id_kategori` = 
+                    `produk`.`id_kategori`
+ORDER BY `produk`.`id_produk` DESC
+ LIMIT 10', [], false)
+ 5 SYSTEMPATH\Model.php(255): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\BaseModel.php(676): CodeIgniter\Model->doFindAll(10, 0)
+ 7 SYSTEMPATH\BaseModel.php(1337): CodeIgniter\BaseModel->findAll(10, 0)
+ 8 APPPATH\Models\ProdukModel.php(43): CodeIgniter\BaseModel->paginate(10, 'produk')
+ 9 APPPATH\Controllers\Produk.php(24): App\Models\ProdukModel->getProdukPaginated(10, '')
+10 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\Produk->index()
+11 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Produk))
+12 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+13 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+14 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+15 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+16 SYSTEMPATH\rewrite.php(44): require_once('D:\\pos\\public\\index.php')
+DEBUG - 2026-11-16 09:17:07 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2026-11-16 09:17:07 --> Error: Call to undefined function App\Controllers\countAll()
+[Method: GET, Route: produk]
+in APPPATH\Controllers\Produk.php on line 37.
+ 1 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\Produk->index()
+ 2 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Produk))
+ 3 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('D:\\pos\\public\\index.php')
+DEBUG - 2026-11-16 09:18:44 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-11-16 09:18:50 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-11-16 09:18:53 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-11-16 09:20:27 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-11-16 09:35:07 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2026-11-16 09:35:07 --> CodeIgniter\Pager\Exceptions\PagerException: "bootstrap_pagination" is not a valid Pager template.
+[Method: GET, Route: produk]
+in SYSTEMPATH\Pager\Pager.php on line 124.
+ 1 SYSTEMPATH\Pager\Pager.php(124): CodeIgniter\Pager\Exceptions\PagerException::forInvalidTemplate('bootstrap_pagination')
+ 2 SYSTEMPATH\Pager\Pager.php(87): CodeIgniter\Pager\Pager->displayLinks('produk', 'bootstrap_pagination')
+ 3 APPPATH\Views\produk\index.php(76): CodeIgniter\Pager\Pager->links('produk', 'bootstrap_pagination')
+ 4 SYSTEMPATH\View\View.php(240): include('D:\\pos\\app\\Views\\produk\\index.php')
+ 5 SYSTEMPATH\View\View.php(243): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 6 SYSTEMPATH\Common.php(1268): CodeIgniter\View\View->render('produk/index', [], true)
+ 7 APPPATH\Controllers\Produk.php(39): view('produk/index', [...])
+ 8 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\Produk->index()
+ 9 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Produk))
+10 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+14 SYSTEMPATH\rewrite.php(44): require_once('D:\\pos\\public\\index.php')
+DEBUG - 2026-11-16 09:36:15 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2026-11-16 09:36:16 --> CodeIgniter\Pager\Exceptions\PagerException: "bootstrap_pagination" is not a valid Pager template.
+[Method: GET, Route: produk]
+in SYSTEMPATH\Pager\Pager.php on line 124.
+ 1 SYSTEMPATH\Pager\Pager.php(124): CodeIgniter\Pager\Exceptions\PagerException::forInvalidTemplate('bootstrap_pagination')
+ 2 SYSTEMPATH\Pager\Pager.php(87): CodeIgniter\Pager\Pager->displayLinks('produk', 'bootstrap_pagination')
+ 3 APPPATH\Views\produk\index.php(76): CodeIgniter\Pager\Pager->links('produk', 'bootstrap_pagination')
+ 4 SYSTEMPATH\View\View.php(240): include('D:\\pos\\app\\Views\\produk\\index.php')
+ 5 SYSTEMPATH\View\View.php(243): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 6 SYSTEMPATH\Common.php(1268): CodeIgniter\View\View->render('produk/index', [], true)
+ 7 APPPATH\Controllers\Produk.php(39): view('produk/index', [...])
+ 8 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\Produk->index()
+ 9 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Produk))
+10 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+14 SYSTEMPATH\rewrite.php(44): require_once('D:\\pos\\public\\index.php')
+DEBUG - 2026-11-16 09:36:19 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2026-11-16 09:36:19 --> CodeIgniter\Pager\Exceptions\PagerException: "bootstrap_pagination" is not a valid Pager template.
+[Method: GET, Route: produk]
+in SYSTEMPATH\Pager\Pager.php on line 124.
+ 1 SYSTEMPATH\Pager\Pager.php(124): CodeIgniter\Pager\Exceptions\PagerException::forInvalidTemplate('bootstrap_pagination')
+ 2 SYSTEMPATH\Pager\Pager.php(87): CodeIgniter\Pager\Pager->displayLinks('produk', 'bootstrap_pagination')
+ 3 APPPATH\Views\produk\index.php(76): CodeIgniter\Pager\Pager->links('produk', 'bootstrap_pagination')
+ 4 SYSTEMPATH\View\View.php(240): include('D:\\pos\\app\\Views\\produk\\index.php')
+ 5 SYSTEMPATH\View\View.php(243): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 6 SYSTEMPATH\Common.php(1268): CodeIgniter\View\View->render('produk/index', [], true)
+ 7 APPPATH\Controllers\Produk.php(39): view('produk/index', [...])
+ 8 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\Produk->index()
+ 9 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Produk))
+10 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+14 SYSTEMPATH\rewrite.php(44): require_once('D:\\pos\\public\\index.php')
+DEBUG - 2026-11-16 09:36:23 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2026-11-16 09:36:23 --> CodeIgniter\Pager\Exceptions\PagerException: "bootstrap_pagination" is not a valid Pager template.
+[Method: GET, Route: produk]
+in SYSTEMPATH\Pager\Pager.php on line 124.
+ 1 SYSTEMPATH\Pager\Pager.php(124): CodeIgniter\Pager\Exceptions\PagerException::forInvalidTemplate('bootstrap_pagination')
+ 2 SYSTEMPATH\Pager\Pager.php(87): CodeIgniter\Pager\Pager->displayLinks('produk', 'bootstrap_pagination')
+ 3 APPPATH\Views\produk\index.php(76): CodeIgniter\Pager\Pager->links('produk', 'bootstrap_pagination')
+ 4 SYSTEMPATH\View\View.php(240): include('D:\\pos\\app\\Views\\produk\\index.php')
+ 5 SYSTEMPATH\View\View.php(243): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 6 SYSTEMPATH\Common.php(1268): CodeIgniter\View\View->render('produk/index', [], true)
+ 7 APPPATH\Controllers\Produk.php(39): view('produk/index', [...])
+ 8 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\Produk->index()
+ 9 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Produk))
+10 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+14 SYSTEMPATH\rewrite.php(44): require_once('D:\\pos\\public\\index.php')
+DEBUG - 2026-11-16 09:37:02 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2026-11-16 09:37:03 --> CodeIgniter\Pager\Exceptions\PagerException: "bootstrap_pagination" is not a valid Pager template.
+[Method: GET, Route: produk]
+in SYSTEMPATH\Pager\Pager.php on line 124.
+ 1 SYSTEMPATH\Pager\Pager.php(124): CodeIgniter\Pager\Exceptions\PagerException::forInvalidTemplate('bootstrap_pagination')
+ 2 SYSTEMPATH\Pager\Pager.php(87): CodeIgniter\Pager\Pager->displayLinks('produk', 'bootstrap_pagination')
+ 3 APPPATH\Views\produk\index.php(76): CodeIgniter\Pager\Pager->links('produk', 'bootstrap_pagination')
+ 4 SYSTEMPATH\View\View.php(240): include('D:\\pos\\app\\Views\\produk\\index.php')
+ 5 SYSTEMPATH\View\View.php(243): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 6 SYSTEMPATH\Common.php(1268): CodeIgniter\View\View->render('produk/index', [], true)
+ 7 APPPATH\Controllers\Produk.php(39): view('produk/index', [...])
+ 8 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\Produk->index()
+ 9 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Produk))
+10 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+14 SYSTEMPATH\rewrite.php(44): require_once('D:\\pos\\public\\index.php')
+DEBUG - 2026-11-16 09:39:51 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2026-11-16 09:39:52 --> CodeIgniter\Pager\Exceptions\PagerException: "bootstrap_pagination" is not a valid Pager template.
+[Method: GET, Route: produk]
+in SYSTEMPATH\Pager\Pager.php on line 124.
+ 1 SYSTEMPATH\Pager\Pager.php(124): CodeIgniter\Pager\Exceptions\PagerException::forInvalidTemplate('bootstrap_pagination')
+ 2 SYSTEMPATH\Pager\Pager.php(87): CodeIgniter\Pager\Pager->displayLinks('produk', 'bootstrap_pagination')
+ 3 APPPATH\Views\produk\index.php(76): CodeIgniter\Pager\Pager->links('produk', 'bootstrap_pagination')
+ 4 SYSTEMPATH\View\View.php(240): include('D:\\pos\\app\\Views\\produk\\index.php')
+ 5 SYSTEMPATH\View\View.php(243): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 6 SYSTEMPATH\Common.php(1268): CodeIgniter\View\View->render('produk/index', [], true)
+ 7 APPPATH\Controllers\Produk.php(39): view('produk/index', [...])
+ 8 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\Produk->index()
+ 9 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Produk))
+10 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+14 SYSTEMPATH\rewrite.php(44): require_once('D:\\pos\\public\\index.php')
+DEBUG - 2026-11-16 09:40:11 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2026-11-16 09:40:11 --> CodeIgniter\Pager\Exceptions\PagerException: "bootstrap_pagination" is not a valid Pager template.
+[Method: GET, Route: produk]
+in SYSTEMPATH\Pager\Pager.php on line 124.
+ 1 SYSTEMPATH\Pager\Pager.php(124): CodeIgniter\Pager\Exceptions\PagerException::forInvalidTemplate('bootstrap_pagination')
+ 2 SYSTEMPATH\Pager\Pager.php(87): CodeIgniter\Pager\Pager->displayLinks('produk', 'bootstrap_pagination')
+ 3 APPPATH\Views\produk\index.php(76): CodeIgniter\Pager\Pager->links('produk', 'bootstrap_pagination')
+ 4 SYSTEMPATH\View\View.php(240): include('D:\\pos\\app\\Views\\produk\\index.php')
+ 5 SYSTEMPATH\View\View.php(243): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 6 SYSTEMPATH\Common.php(1268): CodeIgniter\View\View->render('produk/index', [], true)
+ 7 APPPATH\Controllers\Produk.php(39): view('produk/index', [...])
+ 8 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\Produk->index()
+ 9 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Produk))
+10 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+14 SYSTEMPATH\rewrite.php(44): require_once('D:\\pos\\public\\index.php')
+DEBUG - 2026-11-16 09:40:52 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2026-11-16 09:40:52 --> CodeIgniter\Pager\Exceptions\PagerException: "bootstrap_pagination" is not a valid Pager template.
+[Method: GET, Route: produk]
+in SYSTEMPATH\Pager\Pager.php on line 124.
+ 1 SYSTEMPATH\Pager\Pager.php(124): CodeIgniter\Pager\Exceptions\PagerException::forInvalidTemplate('bootstrap_pagination')
+ 2 SYSTEMPATH\Pager\Pager.php(87): CodeIgniter\Pager\Pager->displayLinks('produk', 'bootstrap_pagination')
+ 3 APPPATH\Views\produk\index.php(76): CodeIgniter\Pager\Pager->links('produk', 'bootstrap_pagination')
+ 4 SYSTEMPATH\View\View.php(240): include('D:\\pos\\app\\Views\\produk\\index.php')
+ 5 SYSTEMPATH\View\View.php(243): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 6 SYSTEMPATH\Common.php(1268): CodeIgniter\View\View->render('produk/index', [], true)
+ 7 APPPATH\Controllers\Produk.php(39): view('produk/index', [...])
+ 8 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\Produk->index()
+ 9 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Produk))
+10 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+14 SYSTEMPATH\rewrite.php(44): require_once('D:\\pos\\public\\index.php')
+DEBUG - 2026-11-16 09:41:40 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2026-11-16 09:41:40 --> CodeIgniter\Pager\Exceptions\PagerException: "bootstrap_pagination" is not a valid Pager template.
+[Method: GET, Route: produk]
+in SYSTEMPATH\Pager\Pager.php on line 124.
+ 1 SYSTEMPATH\Pager\Pager.php(124): CodeIgniter\Pager\Exceptions\PagerException::forInvalidTemplate('bootstrap_pagination')
+ 2 SYSTEMPATH\Pager\Pager.php(87): CodeIgniter\Pager\Pager->displayLinks('produk', 'bootstrap_pagination')
+ 3 APPPATH\Views\produk\index.php(76): CodeIgniter\Pager\Pager->links('produk', 'bootstrap_pagination')
+ 4 SYSTEMPATH\View\View.php(240): include('D:\\pos\\app\\Views\\produk\\index.php')
+ 5 SYSTEMPATH\View\View.php(243): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 6 SYSTEMPATH\Common.php(1268): CodeIgniter\View\View->render('produk/index', [], true)
+ 7 APPPATH\Controllers\Produk.php(39): view('produk/index', [...])
+ 8 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\Produk->index()
+ 9 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Produk))
+10 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+14 SYSTEMPATH\rewrite.php(44): require_once('D:\\pos\\public\\index.php')
+DEBUG - 2026-11-16 09:42:03 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-11-16 09:42:14 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-11-16 09:42:20 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.

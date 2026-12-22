@@ -1,0 +1,9 @@
+[
+    {
+        "waktu": "2026-12-22 15:56:38",
+        "petugas": "amir",
+        "ip": "::1",
+        "aksi": "BACKUP_DB",
+        "detail": "Berhasil membuat backup backup_db_pos_minimarket_20261222_155638.sql."
+    }
+]

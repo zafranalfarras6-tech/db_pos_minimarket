@@ -1,0 +1,232 @@
+CRITICAL - 2026-10-06 09:07:31 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "Kasir.php"
+[Method: GET, Route: /]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(228): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('Kasir.php')
+ 2 SYSTEMPATH\Common.php(1268): CodeIgniter\View\View->render('Kasir', [], true)
+ 3 APPPATH\Controllers\Home.php(10): view('Kasir')
+ 4 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\Home->index()
+ 5 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 6 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('D:\\xamp\\htdocs\\lat1\\public\\index.php')
+CRITICAL - 2026-10-06 09:17:49 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "Kasir.php"
+[Method: GET, Route: /]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(228): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('Kasir.php')
+ 2 SYSTEMPATH\Common.php(1268): CodeIgniter\View\View->render('Kasir', [], true)
+ 3 APPPATH\Controllers\Home.php(10): view('Kasir')
+ 4 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\Home->index()
+ 5 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 6 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('D:\\xamp\\htdocs\\lat1\\public\\index.php')
+CRITICAL - 2026-10-06 09:18:32 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "Belajar.php"
+[Method: GET, Route: /]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(228): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('Belajar.php')
+ 2 SYSTEMPATH\Common.php(1268): CodeIgniter\View\View->render('Belajar', [], true)
+ 3 APPPATH\Controllers\Home.php(10): view('Belajar')
+ 4 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\Home->index()
+ 5 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 6 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('D:\\xamp\\htdocs\\lat1\\public\\index.php')
+CRITICAL - 2026-10-06 09:18:33 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "Belajar.php"
+[Method: GET, Route: /]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(228): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('Belajar.php')
+ 2 SYSTEMPATH\Common.php(1268): CodeIgniter\View\View->render('Belajar', [], true)
+ 3 APPPATH\Controllers\Home.php(10): view('Belajar')
+ 4 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\Home->index()
+ 5 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 6 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('D:\\xamp\\htdocs\\lat1\\public\\index.php')
+CRITICAL - 2026-10-06 09:18:55 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "Belajar.php"
+[Method: GET, Route: /]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(228): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('Belajar.php')
+ 2 SYSTEMPATH\Common.php(1268): CodeIgniter\View\View->render('Belajar', [], true)
+ 3 APPPATH\Controllers\Home.php(10): view('Belajar')
+ 4 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\Home->index()
+ 5 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 6 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('D:\\xamp\\htdocs\\lat1\\public\\index.php')
+CRITICAL - 2026-10-06 09:27:07 --> ArgumentCountError: Too few arguments to function CodeIgniter\Router\RouteCollection::get(), 1 passed in D:\xamp\htdocs\lat1\app\Config\Routes.php on line 7 and at least 2 expected
+[Method: GET, Route: /]
+in SYSTEMPATH\Router\RouteCollection.php on line 1050.
+ 1 APPPATH\Config\Routes.php(7): CodeIgniter\Router\RouteCollection->get('Kasir::index')
+ 2 SYSTEMPATH\Router\RouteCollection.php(339): require('D:\\xamp\\htdocs\\lat1\\app\\Config\\Routes.php')
+ 3 SYSTEMPATH\CodeIgniter.php(841): CodeIgniter\Router\RouteCollection->loadRoutes()
+ 4 SYSTEMPATH\CodeIgniter.php(464): CodeIgniter\CodeIgniter->tryToRouteIt(null)
+ 5 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 7 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 8 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 9 SYSTEMPATH\rewrite.php(44): require_once('D:\\xamp\\htdocs\\lat1\\public\\index.php')
+CRITICAL - 2026-10-06 09:28:05 --> ArgumentCountError: Too few arguments to function CodeIgniter\Router\RouteCollection::get(), 1 passed in D:\xamp\htdocs\lat1\app\Config\Routes.php on line 7 and at least 2 expected
+[Method: GET, Route: belajar]
+in SYSTEMPATH\Router\RouteCollection.php on line 1050.
+ 1 APPPATH\Config\Routes.php(7): CodeIgniter\Router\RouteCollection->get('Kasir::index')
+ 2 SYSTEMPATH\Router\RouteCollection.php(339): require('D:\\xamp\\htdocs\\lat1\\app\\Config\\Routes.php')
+ 3 SYSTEMPATH\CodeIgniter.php(841): CodeIgniter\Router\RouteCollection->loadRoutes()
+ 4 SYSTEMPATH\CodeIgniter.php(464): CodeIgniter\CodeIgniter->tryToRouteIt(null)
+ 5 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 7 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 8 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 9 SYSTEMPATH\rewrite.php(44): require_once('D:\\xamp\\htdocs\\lat1\\public\\index.php')
+CRITICAL - 2026-10-06 09:34:05 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "belajar.php"
+[Method: GET, Route: belajar]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(228): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('belajar.php')
+ 2 SYSTEMPATH\Common.php(1268): CodeIgniter\View\View->render('belajar', [], true)
+ 3 APPPATH\Controllers\Belajar.php(17): view('belajar', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\Belajar->index()
+ 5 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Belajar))
+ 6 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('D:\\xamp\\htdocs\\lat1\\public\\index.php')
+CRITICAL - 2026-10-06 09:41:22 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "view_belajar.php"
+[Method: GET, Route: /]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(228): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('view_belajar.php')
+ 2 SYSTEMPATH\Common.php(1268): CodeIgniter\View\View->render('view_belajar', [], true)
+ 3 APPPATH\Controllers\Home.php(10): view('view_belajar')
+ 4 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\Home->index()
+ 5 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 6 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('D:\\xamp\\htdocs\\lat1\\public\\index.php')
+CRITICAL - 2026-10-06 09:41:22 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "view_belajar.php"
+[Method: GET, Route: /]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(228): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('view_belajar.php')
+ 2 SYSTEMPATH\Common.php(1268): CodeIgniter\View\View->render('view_belajar', [], true)
+ 3 APPPATH\Controllers\Home.php(10): view('view_belajar')
+ 4 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\Home->index()
+ 5 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 6 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('D:\\xamp\\htdocs\\lat1\\public\\index.php')
+CRITICAL - 2026-10-06 09:42:25 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "kasir_view.php"
+[Method: GET, Route: kasir]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(228): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('kasir_view.php')
+ 2 SYSTEMPATH\Common.php(1268): CodeIgniter\View\View->render('kasir_view', [], true)
+ 3 APPPATH\Controllers\Kasir.php(26): view('kasir_view', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\Kasir->index()
+ 5 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Kasir))
+ 6 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('D:\\xamp\\htdocs\\lat1\\public\\index.php')
+CRITICAL - 2026-10-06 09:42:35 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "view_belajar.php"
+[Method: GET, Route: /]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(228): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('view_belajar.php')
+ 2 SYSTEMPATH\Common.php(1268): CodeIgniter\View\View->render('view_belajar', [], true)
+ 3 APPPATH\Controllers\Home.php(10): view('view_belajar')
+ 4 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\Home->index()
+ 5 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 6 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('D:\\xamp\\htdocs\\lat1\\public\\index.php')
+CRITICAL - 2026-10-06 09:42:36 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "view_belajar.php"
+[Method: GET, Route: /]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(228): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('view_belajar.php')
+ 2 SYSTEMPATH\Common.php(1268): CodeIgniter\View\View->render('view_belajar', [], true)
+ 3 APPPATH\Controllers\Home.php(10): view('view_belajar')
+ 4 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\Home->index()
+ 5 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 6 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('D:\\xamp\\htdocs\\lat1\\public\\index.php')
+CRITICAL - 2026-10-06 09:43:11 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "Kasir.php"
+[Method: GET, Route: /]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(228): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('Kasir.php')
+ 2 SYSTEMPATH\Common.php(1268): CodeIgniter\View\View->render('Kasir', [], true)
+ 3 APPPATH\Controllers\Home.php(10): view('Kasir')
+ 4 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\Home->index()
+ 5 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 6 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('D:\\xamp\\htdocs\\lat1\\public\\index.php')
+CRITICAL - 2026-10-06 09:44:26 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "kasir_view.php"
+[Method: GET, Route: kasir]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(228): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('kasir_view.php')
+ 2 SYSTEMPATH\Common.php(1268): CodeIgniter\View\View->render('kasir_view', [], true)
+ 3 APPPATH\Controllers\Kasir.php(26): view('kasir_view', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\Kasir->index()
+ 5 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Kasir))
+ 6 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('D:\\xamp\\htdocs\\lat1\\public\\index.php')
+CRITICAL - 2026-10-06 09:44:27 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "kasir_view.php"
+[Method: GET, Route: kasir]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(228): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('kasir_view.php')
+ 2 SYSTEMPATH\Common.php(1268): CodeIgniter\View\View->render('kasir_view', [], true)
+ 3 APPPATH\Controllers\Kasir.php(26): view('kasir_view', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\Kasir->index()
+ 5 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Kasir))
+ 6 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('D:\\xamp\\htdocs\\lat1\\public\\index.php')
+CRITICAL - 2026-10-06 09:44:27 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "kasir_view.php"
+[Method: GET, Route: kasir]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(228): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('kasir_view.php')
+ 2 SYSTEMPATH\Common.php(1268): CodeIgniter\View\View->render('kasir_view', [], true)
+ 3 APPPATH\Controllers\Kasir.php(26): view('kasir_view', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\Kasir->index()
+ 5 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Kasir))
+ 6 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('D:\\xamp\\htdocs\\lat1\\public\\index.php')
+CRITICAL - 2026-10-06 09:44:27 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "kasir_view.php"
+[Method: GET, Route: kasir]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(228): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('kasir_view.php')
+ 2 SYSTEMPATH\Common.php(1268): CodeIgniter\View\View->render('kasir_view', [], true)
+ 3 APPPATH\Controllers\Kasir.php(26): view('kasir_view', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\Kasir->index()
+ 5 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Kasir))
+ 6 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('D:\\xamp\\htdocs\\lat1\\public\\index.php')

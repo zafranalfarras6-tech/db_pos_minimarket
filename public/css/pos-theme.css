@@ -1,0 +1,25 @@
+/* public/css/pos-theme.css */
+
+body {
+    background-color: #f0e5e9;
+    font-family: 'Inter', system-ui, sans-serif;
+    color: #061ace;
+}
+
+.navbar-pos {
+    background: #0d3eaf; /* Slate 900 */
+    border-bottom: 2px solid #dd4814; /* CI4 Flame */
+}
+
+.sidebar {
+    min-height: calc(100vh - 60px);
+    background: #ffffff;
+    border-right: 1px solid #dbf7e7;
+}
+
+.sidebar .nav-link.active {
+    color: #ffffff !important;
+    background: #9a07b8;
+    font-weight: 600;
+    box-shadow: 0 4px 10px rgba(221, 72, 20, 0.25);
+}
